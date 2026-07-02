@@ -1,0 +1,5 @@
+.env
+project/.env
+project/node/
+node_modules/
+project/.env.example
